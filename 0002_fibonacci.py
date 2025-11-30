@@ -1,4 +1,4 @@
-def fibonacci (N): #comienza en 1 #para valores bajos
+def fibonacci (N): #comienza en 1 #para valores bajos, mala eficiencia
     if N <= 2:
         return 1
     else:
@@ -6,7 +6,7 @@ def fibonacci (N): #comienza en 1 #para valores bajos
 n =5
 print(f"El número fibonacci ubicado en la posición {n} es {fibonacci(n)}")
 
-def fibonacci2 (N): #comienza en 1  #para todos los valores de N
+def fibonacci2 (N): #comienza en 1  #para todos los valores de N sin demora
     if N <= 2:
         return 1
     else:
